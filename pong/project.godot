@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="Test_Pong"
+config/name="Pong"
 run/main_scene="uid://cdj3lsbhuyehh"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://pic/icon.svg"
