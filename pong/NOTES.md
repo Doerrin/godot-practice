@@ -3,10 +3,15 @@
 ## 学到的
 
 - **场景与节点**：球、挡板、边墙各自是独立场景，靠 `Area2D` 的重叠检测互相通信，而不是互相持有引用。
-- **`_physics_process` 与 `_process`**：球的位移写在 `_physics_process` 里，按帧累加 `position`。
+- **`_physics_process` 与 `_process`**：球的位移写在 `_physics_process` 里，按帧累加 `position`；涉及碰撞的检测也应放在同一个帧节奏里，见下方「踩过的坑」。
 - **分组**：球在 `_ready` 里 `add_to_group("Ball")`，边墙和挡板用 `is_in_group("Ball")` 找它，解耦了具体节点路径。
 - **输入映射**：`project.godot` 里定义了 `player1_up/dw`、`player2_up/dw`，脚本用 `Input.get_action_strength()` 取按键强度。
-- **Autoload**：`Point` 被注册成单例，用于计分。
+- **Autoload**：`Point` 被注册成单例，用来在场景之间共享分数。
+
+## 踩过的坑
+
+- **只有玩家 2 能计分**：计分写在球的 `_reset_pos()` 里，最初只更新了一方的计数，另一方的分数字牌没有绑定到对应变量。修法是 `Point` 里分别存 `point1` / `point2`，两块 `Label` 各自每帧读自己的那个值，复位时按球的 x 坐标决定记给谁。
+- **重叠检测写在 `_process` 会漏判**：边墙的检测从 `_process` 换到 `_physics_process`，和球的位移保持同一物理帧节奏。放在 `_process` 里球可能在一帧内穿过而检测不到。
 
 ## 未来可能的方向（未决定）
 
@@ -16,7 +21,3 @@
 - [ ] **图片优化** —— 待细化：可能是球和挡板换成像素风 sprite，也可能只换图标与背景线条。
 
 判断能不能转成 issue 的标准：写得出「做完之后怎么验证」才算。
-
-## 已知未完成
-
-- 计分逻辑尚未实现。`point_scene/point_scene.tscn` 场景已搭好，但 `point/point.gd` 和 `point/label.gd` 是空脚本。
