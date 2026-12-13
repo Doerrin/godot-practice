@@ -1,14 +1,22 @@
 [gd_scene format=3 uid="uid://cqfwo418rse3"]
 
-[ext_resource type="Script" uid="uid://b2w2k64eyhb8k" path="res://point/label.gd" id="1_ywtr2"]
+[ext_resource type="Script" uid="uid://b2w2k64eyhb8k" path="res://point/label_1.gd" id="1_ywtr2"]
+[ext_resource type="Script" uid="uid://dpyij1lpek6om" path="res://point/label_2.gd" id="2_k7ll5"]
 
 [node name="Node" type="Node" unique_id=377492496]
+metadata/_edit_vertical_guides_ = [536.0]
+metadata/_edit_horizontal_guides_ = [158.0]
 
 [node name="Label" type="Label" parent="." unique_id=591611291]
-offset_right = 40.0
-offset_bottom = 23.0
+offset_left = 840.0
+offset_top = 158.0
+offset_right = 880.0
+offset_bottom = 181.0
 script = ExtResource("1_ywtr2")
 
 [node name="Label2" type="Label" parent="." unique_id=1994048384]
-offset_right = 40.0
-offset_bottom = 23.0
+offset_left = 214.0
+offset_top = 158.0
+offset_right = 254.0
+offset_bottom = 181.0
+script = ExtResource("2_k7ll5")

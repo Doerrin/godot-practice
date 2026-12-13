@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cdj3lsbhuyehh" path="res://Pong/pong.tscn" id="4_k3yxg"]
 [ext_resource type="PackedScene" uid="uid://8bhiqsanug15" path="res://player/player1/player1.tscn" id="5_8s4k5"]
 [ext_resource type="PackedScene" uid="uid://c6x4cttk8rwk8" path="res://player/player2/player2.tscn" id="6_rtv6b"]
+[ext_resource type="PackedScene" uid="uid://cqfwo418rse3" path="res://point_scene/point_scene.tscn" id="7_k3yxg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_r0doj"]
 size = Vector2(12.5, 650)
@@ -62,3 +63,5 @@ position = Vector2(1082, 280)
 
 [node name="Player2" parent="." unique_id=1516645533 instance=ExtResource("6_rtv6b")]
 position = Vector2(56, 269)
+
+[node name="Node" parent="." unique_id=377492496 instance=ExtResource("7_k3yxg")]

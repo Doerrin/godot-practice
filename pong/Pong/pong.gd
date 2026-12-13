@@ -19,6 +19,10 @@ func _physics_process(delta: float) -> void:
 	position = position + Vector2(vec_x, vec_y)
 
 func _reset_pos():
+	if position.x <= 576:
+		Point.point1 += 1
+	else:
+		Point.point2 += 1
 	vec_x = 3
 	vec_y = 3
 	position = init_pos
