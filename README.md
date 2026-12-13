@@ -8,7 +8,9 @@
 
 | 项目 | 内容 | 状态 | AI 辅助 |
 |------|------|------|---------|
-| [pong](pong/) | 经典乒乓：两个挡板对打 | 双人计分正常，已发布 Windows 版 | 部分 |
+| [pong](pong/) | 经典乒乓：两个挡板对打 | v1.0.0 · 双人计分正常 | 部分 |
+
+最新发布：[Pong v1.0.0](https://github.com/Doerrin/godot-practice/releases/tag/pong-v1.0.0)
 
 ## 怎么打开
 

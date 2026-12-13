@@ -22,7 +22,11 @@
 
 ## 当前状态
 
-双人对打正常，双方计分正常。已导出 Windows 版本，见 Releases。
+双人对打正常，双方计分正常。最新发布 [v1.0.0](https://github.com/Doerrin/godot-practice/releases/tag/pong-v1.0.0)。
+
+## 下载
+
+[Windows 版 v1.0.0](https://github.com/Doerrin/godot-practice/releases/download/pong-v1.0.0/Pong-win64-v1.0.0.zip) · [全部版本](https://github.com/Doerrin/godot-practice/releases)
 
 ## 导出
 
