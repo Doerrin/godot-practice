@@ -1,0 +1,12 @@
+# Godot 4+
+.godot/
+/android/
+
+# 导出产物（放 Releases，不进仓库）
+/build/
+/export/
+*.translation
+
+# 编辑器 / 系统杂项
+.DS_Store
+Thumbs.db

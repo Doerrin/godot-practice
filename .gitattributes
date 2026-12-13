@@ -1,0 +1,25 @@
+# 仓库内文本一律 LF；Windows 脚本保留 CRLF
+* text=auto eol=lf
+
+# GDScript 计入语言统计，Godot 的文本资源不计入
+*.gd      text linguist-language=GDScript
+*.tscn    text linguist-detectable=false
+*.tres    text linguist-detectable=false
+*.import  text linguist-detectable=false
+*.uid     text linguist-detectable=false
+*.godot   text linguist-detectable=false
+
+# 二进制资源，不走文本 diff
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.webp binary
+*.ogg  binary
+*.wav  binary
+*.ttf  binary
+*.otf  binary
+
+# Windows 脚本
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cdj3lsbhuyehh"]
+
+[ext_resource type="Script" uid="uid://creul2wv4twq5" path="res://Pong/pong.gd" id="1_0b38u"]
+[ext_resource type="Texture2D" uid="uid://5y4l2ewg5wx" path="res://pic/icon.svg" id="1_0u7ky"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_r0doj"]
+
+[node name="Area2D" type="Area2D" unique_id=219157731]
+position = Vector2(572, 320)
+script = ExtResource("1_0b38u")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=298774748]
+shape = SubResource("CircleShape2D_r0doj")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=277466815]
+scale = Vector2(0.109375, 0.109375)
+texture = ExtResource("1_0u7ky")

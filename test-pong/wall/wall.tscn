@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://b0wdwviv567wm"]
+
+[ext_resource type="Texture2D" uid="uid://5y4l2ewg5wx" path="res://pic/icon.svg" id="1_qswlj"]
+[ext_resource type="Script" uid="uid://dqx5dtg7jwfu1" path="res://wall/wall_x.gd" id="2_qswlj"]
+[ext_resource type="Script" uid="uid://wkgo0b6fxc0t" path="res://wall/wall_y.gd" id="3_rtv6b"]
+[ext_resource type="PackedScene" uid="uid://cdj3lsbhuyehh" path="res://Pong/pong.tscn" id="4_k3yxg"]
+[ext_resource type="PackedScene" uid="uid://8bhiqsanug15" path="res://player/player1/player1.tscn" id="5_8s4k5"]
+[ext_resource type="PackedScene" uid="uid://c6x4cttk8rwk8" path="res://player/player2/player2.tscn" id="6_rtv6b"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r0doj"]
+size = Vector2(12.5, 650)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gaoy5"]
+size = Vector2(1170, 20)
+
+[node name="Node" type="Node" unique_id=2038181485]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1138041743]
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.012617188, 0.012617188, 0.012617188, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=900234582]
+position = Vector2(576, 324)
+scale = Vector2(0.14843734, 5.0390625)
+texture = ExtResource("1_qswlj")
+
+[node name="Wall-L" type="Area2D" parent="." unique_id=565044783]
+script = ExtResource("2_qswlj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wall-L" unique_id=1115989686]
+position = Vector2(-1, 325)
+shape = SubResource("RectangleShape2D_r0doj")
+
+[node name="Wall-R" type="Area2D" parent="." unique_id=552291330]
+script = ExtResource("2_qswlj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wall-R" unique_id=1302785591]
+position = Vector2(1153, 325)
+shape = SubResource("RectangleShape2D_r0doj")
+
+[node name="Wall-T" type="Area2D" parent="." unique_id=101834887]
+script = ExtResource("3_rtv6b")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wall-T" unique_id=456488336]
+position = Vector2(575, 0)
+shape = SubResource("RectangleShape2D_gaoy5")
+
+[node name="Wall-B" type="Area2D" parent="." unique_id=253015655]
+script = ExtResource("3_rtv6b")
+y = -5
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wall-B" unique_id=1100307642]
+position = Vector2(576, 643)
+shape = SubResource("RectangleShape2D_gaoy5")
+
+[node name="Area2D" parent="." unique_id=219157731 instance=ExtResource("4_k3yxg")]
+position = Vector2(575, 335)
+
+[node name="Player1" parent="." unique_id=106474769 instance=ExtResource("5_8s4k5")]
+position = Vector2(1082, 280)
+
+[node name="Player2" parent="." unique_id=1516645533 instance=ExtResource("6_rtv6b")]
+position = Vector2(56, 269)

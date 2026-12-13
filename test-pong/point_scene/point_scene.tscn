@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cqfwo418rse3"]
+
+[ext_resource type="Script" uid="uid://b2w2k64eyhb8k" path="res://point/label.gd" id="1_ywtr2"]
+
+[node name="Node" type="Node" unique_id=377492496]
+
+[node name="Label" type="Label" parent="." unique_id=591611291]
+offset_right = 40.0
+offset_bottom = 23.0
+script = ExtResource("1_ywtr2")
+
+[node name="Label2" type="Label" parent="." unique_id=1994048384]
+offset_right = 40.0
+offset_bottom = 23.0
